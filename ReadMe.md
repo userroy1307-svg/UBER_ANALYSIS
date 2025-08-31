@@ -350,8 +350,10 @@ plt.show()
 ~~~
 ![image](images/output_7.png)
 
+
 INSIGHTS: Cancellation rates throughout the year are consistently higher for drivers than for customers across all vehicle categories, with autos—the most popular vehicle type—experiencing the highest cancellation rates among both groups. For autos, driver cancellation rates hover around 0.35% to 0.40% monthly, while customer cancellations remain below 0.20%, both showing minor fluctuations but no drastic shifts during the year. Across the broader platform, driver-initiated cancellations are about twice as common as those from customers, and this pattern of higher driver cancellations holds true for Go Mini and Go Sedan as well, though their overall rates are lower than those for autos.
 
 # KEY TAKEAWAYS FROM THE PROJECT
 
-Auto bookings peak during weekday evenings, with lower ridership on weekends and minimal activity on festivals like Diwali. Auto fares stay stable on weekdays but fluctuate more on weekends and show sharp price spikes during festivals. Driver cancellations exceed customer cancellations year-round, with autos having the highest cancellation rates among vehicle types, though rates remain generally low. Overall, autos dominate the market with clear usage, pricing, and cancellation patterns that reflect typical commuter behavior and event-driven demand shifts.
+Auto bookings peak during weekday evenings, with lower ridership on weekends and minimal activity on festivals like Diwali. Auto fares stay stable on weekdays but fluctuate more on weekends and show sharp price spikes during festivals. Driver cancellations exceed customer cancellations year-round, with autos having the highest cancellation rates among vehicle types, though rates remain generally low. Overall, autos dominate the market with clear usage, pricing, and cancellation patterns that reflect typical commuter behavior and event-driven demand shifts. (Kindly have a look at the caution mentioned above)
+
